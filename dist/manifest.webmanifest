@@ -1,0 +1,11 @@
+{
+  "name": "Свадебное приглашение — Айнур и Карина",
+  "short_name": "Приглашение",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#271208",
+  "theme_color": "#271208",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "chocolate-curtain-invitation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "start": "node scripts/serve.mjs",
+    "optimize": "node scripts/optimize-images.mjs",
+    "check": "node scripts/check.mjs",
+    "build": "npm run check"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6"
+  }
+}

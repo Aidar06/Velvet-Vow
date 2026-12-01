@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#271208" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="robots" content="index,follow" />
+    <meta name="description" content="Свадебное приглашение Айнур и Карины" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Айнур &amp; Карина — свадебное приглашение" />
+    <meta property="og:description" content="Откройте приглашение и узнайте все детали свадебного дня." />
+    <meta property="og:image" content="/assets/images/chocolate-curtain-background.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <base href="/" />
+    <title>Айнур &amp; Карина — свадебное приглашение</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="preload" href="assets/images/chocolate-curtain-background.webp" as="image" type="image/webp" fetchpriority="high" />
+    <link rel="preload" href="assets/fonts/great-vibes.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css?v=2" />
+    <script src="app.js?v=2" defer></script>
+  </head>
+  <body>
+    <main class="invitation-shell">
+      <section class="hero" aria-labelledby="couple-names">
+        <div class="hero-shade" aria-hidden="true"></div>
+
+        <header class="hero-header hero-reveal" style="--delay: 80ms">
+          <span></span>
+          <p>Свадебное приглашение</p>
+          <span></span>
+        </header>
+
+        <div class="hero-copy">
+          <p class="hero-kicker hero-reveal" style="--delay: 400ms">
+            Мы приглашаем вас разделить<br />
+            этот особенный день
+          </p>
+          <h1 id="couple-names" class="couple-names">
+            <span class="hero-reveal" style="--delay: 500ms">Айнур</span>
+            <i class="hero-reveal" style="--delay: 650ms">&amp;</i>
+            <span class="hero-reveal" style="--delay: 760ms">Карина</span>
+          </h1>
+          <div class="wedding-date hero-reveal" style="--delay: 980ms" aria-label="15 января 2027 года">
+            <b>15</b><span></span><b>01</b><span></span><b>2027</b>
+          </div>
+        </div>
+
+        <div class="scroll-note hero-reveal" style="--delay: 1150ms" aria-hidden="true">
+          <p>Листайте вниз</p>
+          <span></span>
+        </div>
+      </section>
+
+      <section class="invitation-message" aria-labelledby="invitation-title">
+        <div class="message-shade" aria-hidden="true"></div>
+
+        <div class="message-scene scroll-reveal">
+          <img
+            class="lace-panel"
+            src="assets/images/ivory-lace-panel.webp"
+            alt=""
+            loading="lazy"
+            decoding="async"
+          />
+
+          <div class="message-copy">
+            <p class="message-kicker">С особым трепетом</p>
+            <h2 id="invitation-title">Дорогие родные<br />и близкие!</h2>
+            <span class="message-divider" aria-hidden="true">❦</span>
+            <p class="message-text">
+              В нашей истории любви наступает новая глава.
+              Мы будем счастливы разделить этот особенный день вместе с вами!
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="calendar-section" aria-labelledby="calendar-title">
+        <div class="calendar-card scroll-reveal">
+          <span class="calendar-ornament calendar-ornament--top" aria-hidden="true">❦</span>
+
+          <header class="calendar-heading">
+            <p>Сохраните эту дату</p>
+            <h2 id="calendar-title"><span id="calendar-month">Июнь</span> <b id="calendar-year">2027</b></h2>
+            <span class="calendar-date-label" id="calendar-date-label">12 июня 2027</span>
+          </header>
+
+          <div class="calendar-weekdays" aria-hidden="true">
+            <span>Пн</span><span>Вт</span><span>Ср</span><span>Чт</span><span>Пт</span><span>Сб</span><span>Вс</span>
+          </div>
+          <div class="calendar-grid" id="calendar-grid" role="grid" aria-label="Календарь на июнь 2027 года"></div>
+
+          <p class="calendar-note">День, когда начнётся<br />наша новая история</p>
+          <span class="calendar-ornament calendar-ornament--bottom" aria-hidden="true">❦</span>
+        </div>
+      </section>
+
+      <section class="venue-section" id="venue-section" aria-labelledby="venue-title">
+        <div class="venue-content scroll-reveal">
+          <p class="venue-kicker">Будем ждать вас</p>
+          <h2 id="venue-title">Место проведения</h2>
+
+          <div class="venue-building" aria-hidden="true">
+            <span class="venue-building-glow"></span>
+            <img
+              src="assets/images/location-palace.webp"
+              alt=""
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+
+          <div class="venue-details">
+            <p class="venue-type" id="venue-type">Банкетный зал</p>
+            <h3 id="venue-name">Изумруд</h3>
+            <span class="venue-divider" aria-hidden="true">❦</span>
+            <address id="venue-address">г. Бишкек, ул. Чуй, 123</address>
+          </div>
+
+          <nav class="venue-actions" id="venue-actions" aria-label="Открыть место проведения на карте">
+            <a id="google-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=%D0%B3.%20%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA%2C%20%D1%83%D0%BB.%20%D0%A7%D1%83%D0%B9%2C%20123" target="_blank" rel="noopener noreferrer">Google Maps</a>
+            <a id="two-gis-link" href="https://2gis.kg/search/%D0%B3.%20%D0%91%D0%B8%D1%88%D0%BA%D0%B5%D0%BA%2C%20%D1%83%D0%BB.%20%D0%A7%D1%83%D0%B9%2C%20123" target="_blank" rel="noopener noreferrer">2ГИС</a>
+          </nav>
+        </div>
+      </section>
+
+      <section class="program-section" id="program-section" aria-labelledby="program-title">
+        <header class="program-heading scroll-reveal">
+          <p>Этот особенный день</p>
+          <h2 id="program-title">Программа дня</h2>
+        </header>
+
+        <img
+          class="program-feather"
+          id="program-feather"
+          src="assets/images/events-feather.webp"
+          alt=""
+          aria-hidden="true"
+        />
+
+        <ol class="program-list" id="program-list">
+          <li class="program-event scroll-reveal">
+            <time>15:00</time><div><h3>Сбор гостей</h3><p>Приветственный фуршет</p></div>
+          </li>
+          <li class="program-event scroll-reveal">
+            <time>16:00</time><div><h3>Торжественная церемония</h3><p>Самые важные слова этого дня</p></div>
+          </li>
+          <li class="program-event scroll-reveal">
+            <time>17:00</time><div><h3>Праздничный банкет</h3><p>Ужин, тосты и поздравления</p></div>
+          </li>
+          <li class="program-event scroll-reveal">
+            <time>20:00</time><div><h3>Вечерняя программа</h3><p>Музыка, танцы и яркие эмоции</p></div>
+          </li>
+          <li class="program-event scroll-reveal">
+            <time>23:00</time><div><h3>Завершение вечера</h3><p>Спасибо, что разделили этот день с нами</p></div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="wishes-section" id="wishes-section" aria-labelledby="wishes-title">
+        <div class="wishes-content scroll-reveal">
+          <p class="wishes-kicker">От всего сердца</p>
+          <h2 id="wishes-title">Наши пожелания</h2>
+          <span class="wishes-divider" aria-hidden="true">❦</span>
+          <p class="wishes-text" id="wishes-text">
+            Самый ценный подарок для нас — ваше присутствие, улыбки и хорошее настроение!
+          </p>
+          <span class="wishes-signature" aria-hidden="true">С любовью</span>
+        </div>
+      </section>
+
+      <section class="rsvp-section" id="rsvp-section" aria-labelledby="rsvp-title">
+        <div class="rsvp-heading scroll-reveal">
+          <p>Ваш ответ поможет нам</p>
+          <h2 id="rsvp-title" aria-label="Анкета гостя"><span class="rsvp-title-first">Анкета</span><span class="rsvp-title-second" aria-hidden="true">гостя</span></h2>
+          <span>Пожалуйста, подтвердите своё присутствие</span>
+        </div>
+
+        <form class="rsvp-form scroll-reveal" id="rsvp-form">
+          <label class="rsvp-field">
+            <span>Ваше имя</span>
+            <input id="guest-name" name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться?" required />
+          </label>
+
+          <fieldset class="rsvp-attendance">
+            <legend>Вы сможете прийти?</legend>
+            <label><input type="radio" name="attendance" value="yes" checked /><span>С радостью приду</span></label>
+            <label><input type="radio" name="attendance" value="no" /><span>К сожалению, не смогу</span></label>
+          </fieldset>
+
+          <label class="rsvp-field rsvp-count" id="guest-count-field">
+            <span>Количество гостей</span>
+            <select id="guest-count" name="count" aria-label="Количество гостей">
+              <option value="1">1 гость</option>
+              <option value="2">2 гостя</option>
+              <option value="3">3 гостя</option>
+              <option value="4">4 гостя</option>
+              <option value="5">5 гостей</option>
+              <option value="6">6 гостей</option>
+            </select>
+          </label>
+
+          <label class="rsvp-field" id="guest-wish-field">
+            <span>Ваше пожелание</span>
+            <textarea id="guest-wish" name="wish" rows="3" placeholder="Несколько тёплых слов…"></textarea>
+          </label>
+
+          <button class="rsvp-submit" id="rsvp-submit" type="submit">Подтвердить участие</button>
+          <p class="rsvp-status" id="rsvp-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="closing-section" aria-labelledby="closing-title">
+        <div class="closing-inner scroll-reveal">
+          <p class="closing-kicker" id="closing-title">До нашей свадьбы</p>
+          <div class="countdown" aria-live="polite" aria-label="Обратный отсчёт до свадьбы">
+            <div><strong id="countdown-days">00</strong><span>дней</span></div>
+            <div><strong id="countdown-hours">00</strong><span>часов</span></div>
+            <div><strong id="countdown-minutes">00</strong><span>минут</span></div>
+            <div><strong id="countdown-seconds">00</strong><span>секунд</span></div>
+          </div>
+          <div class="closing-signature">
+            <span>С любовью,</span>
+            <strong id="closing-names">Айнур &amp; Карина</strong>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <nav class="language-switch" id="language-switch" aria-label="Выбор языка">
+      <button type="button" data-language="ru" aria-pressed="true">RU</button>
+      <button type="button" data-language="ky" aria-pressed="false">KG</button>
+      <button type="button" data-language="kk" aria-pressed="false">KZ</button>
+    </nav>
+  </body>
+</html>

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#271208" />
+    <meta name="robots" content="noindex,nofollow" />
+    <base href="/" />
+    <title>Айнур &amp; Карина — превью приглашения</title>
+    <link rel="preload" href="assets/images/chocolate-curtain-background.webp" as="image" type="image/webp" fetchpriority="high" />
+    <link rel="preload" href="assets/fonts/great-vibes.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css?v=2" />
+    <style>
+      html, body, .invitation-shell, .hero { width: 100%; height: 100%; min-height: 100svh; overflow: hidden; }
+      .hero-reveal { opacity: 1 !important; transform: none !important; animation: none !important; }
+      .scroll-note { display: none; }
+    </style>
+  </head>
+  <body>
+    <main class="invitation-shell">
+      <section class="hero" aria-labelledby="preview-names">
+        <div class="hero-shade" aria-hidden="true"></div>
+        <header class="hero-header hero-reveal"><span></span><p>Свадебное приглашение</p><span></span></header>
+        <div class="hero-copy">
+          <p class="hero-kicker hero-reveal">Мы приглашаем вас разделить<br />этот особенный день</p>
+          <h1 id="preview-names" class="couple-names"><span class="hero-reveal">Айнур</span><i class="hero-reveal">&amp;</i><span class="hero-reveal">Карина</span></h1>
+          <div class="wedding-date hero-reveal" aria-label="15 января 2027 года"><b>15</b><span></span><b>01</b><span></span><b>2027</b></div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
