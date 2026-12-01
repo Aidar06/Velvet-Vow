@@ -76,7 +76,9 @@ for (const source of [html, preview, css]) {
 }
 
 assert.doesNotThrow(() => JSON.parse(fs.readFileSync(path.join(dist, "manifest.webmanifest"), "utf8")));
-assert.doesNotThrow(() => JSON.parse(fs.readFileSync(path.resolve(dist, "../vercel.json"), "utf8")));
+const vercel = JSON.parse(fs.readFileSync(path.resolve(dist, "../vercel.json"), "utf8"));
+assert(vercel.rewrites?.some((rule) => rule.source === "/preview" && rule.destination === "/preview.html"), "Vercel preview rewrite is missing");
+assert(vercel.rewrites?.some((rule) => rule.destination === "/index.html"), "Vercel invitation rewrite is missing");
 const syntax = spawnSync(process.execPath, ["--check", path.join(dist, "app.js")], { encoding: "utf8" });
 assert.equal(syntax.status, 0, syntax.stderr || syntax.stdout);
 console.log("Passed: publication routes, preview, languages, RSVP, countdown and all assets are ready.");
